@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MadeswaranHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap">
+    <p class="eyebrow">PROJECT HUB</p>
+    <h1>MadeswaranHub</h1>
+    <p class="sub">All the apps and websites I have built, in one place. Click a project to open it.</p>
+    <p class="count"><span id="project-count">0</span> projects saved</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="Search and filter projects">
+    <input id="search" type="search" placeholder="Search projects, tech, keywords..." aria-label="Search projects">
+    <div class="filters" role="group" aria-label="Filter by status">
+      <button type="button" class="filter-btn active" data-filter="All">All</button>
+      <button type="button" class="filter-btn" data-filter="Live">Live</button>
+      <button type="button" class="filter-btn" data-filter="Completed">Completed</button>
+      <button type="button" class="filter-btn" data-filter="In progress">In progress</button>
+    </div>
+  </section>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>No projects match your search. Try a different keyword or filter.</p>
+
+  <section class="add-box">
+    <h2>Add a new project</h2>
+    <p class="hint">New projects are saved in this browser and will be here when you come back.</p>
+    <form id="add-form">
+      <label>Project name
+        <input id="f-name" type="text" required placeholder="e.g. AI Chatbot">
+      </label>
+      <label>Description
+        <textarea id="f-desc" rows="3" required placeholder="What does this project do?"></textarea>
+      </label>
+      <label>App / website link
+        <input id="f-link" type="url" required placeholder="https://example.com">
+      </label>
+      <label>Tech used (comma separated)
+        <input id="f-tech" type="text" placeholder="React, Firebase, Python">
+      </label>
+      <label>Status
+        <select id="f-status">
+          <option>Live</option>
+          <option>Completed</option>
+          <option>In progress</option>
+        </select>
+      </label>
+      <button type="submit" class="primary-btn">Save project</button>
+    </form>
+    <button type="button" id="reset-btn" class="ghost-btn">Reset to default projects</button>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">Built by Madeswaran M · UI/UX Designer | Full-Stack Developer</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
